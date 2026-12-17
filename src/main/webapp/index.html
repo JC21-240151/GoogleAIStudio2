@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>牛タン店</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h1>牛タン店</h1>
+
+    <p>お問い合わせ内容を入力してください。</p>
+
+    <form action="GyutanServlet" method="post">
+
+        <input
+            type="text"
+            name="inquiry"
+            placeholder="例：営業時間を教えてください"
+        >
+
+        <button type="submit">検索</button>
+
+    </form>
+
+    <h2>ページ一覧</h2>
+
+    <a href="jsp/outline.jsp">概略</a>
+
+    <a href="jsp/menu.jsp">メニュー</a>
+
+    <a href="jsp/online.jsp">通販</a>
+
+</body>
+</html>
